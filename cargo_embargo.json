@@ -1,5 +1,11 @@
 {
   "run_cargo": false,
+  "package": {
+    "vsprintf": {
+      "add_toplevel_block": "android/wrapper.bp",
+      "patch": "patches/Android.bp.patch"
+    }
+  },
   "module_visibility": {
     "libvsprintf": [
       "//external/rust/crates/libbpf-rs"
